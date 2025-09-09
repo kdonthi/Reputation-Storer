@@ -8,6 +8,7 @@ interface IDao {
 }
 
 contract Dao is IDao {
+
     mapping(address => uint256) public balances;
 
     // Payable constructor

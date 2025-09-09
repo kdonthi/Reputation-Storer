@@ -29,3 +29,13 @@ await deploy({
     args: [address, 3n],
     value: parseEther('1'),
 })
+
+await deploy({
+    name: 'ReputationScore',
+    args: [],
+})
+
+await deploy({
+    name: 'ZKEmailReputationScore',
+    args: [],
+})
